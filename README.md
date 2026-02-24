@@ -29,7 +29,7 @@ A comprehensive Management Portal for agencies to manage clients, employees, ser
 ### 1. Clone the repository
 ```bash
 git clone <repository-url>
-cd "Mohd Tech Agency"
+cd "mohd-tech-agency"
 ```
 
 ### 2. Backend Setup
@@ -76,13 +76,6 @@ cd frontend
 npm run dev
 ```
 
-### 6. Running Tests
-The backend includes a suite of automated tests.
-```bash
-cd backend
-npm test
-```
-
 ---
 
 ## 🔐 Test Login Credentials
@@ -97,12 +90,33 @@ npm test
 ---
 
 ## 📸 Screenshots
-*(Add your screenshots here)*
-- **Dashboard**: `[Link to screenshot]`
-- **Project Management**: `[Link to screenshot]`
-- **Messaging System**: `[Link to screenshot]`
+- **Dashboard**: 
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 39 02 AM" src="https://github.com/user-attachments/assets/c56a9ec1-f904-4cd5-bb7d-780be2c4cd02" />
 
----
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 39 20 AM" src="https://github.com/user-attachments/assets/2bfabd8f-a2a7-4725-9cc9-5acf3eac085d" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 39 27 AM" src="https://github.com/user-attachments/assets/0af6be8c-874f-4e84-b6ea-347ac2dc3bc0" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 39 44 AM" src="https://github.com/user-attachments/assets/be6ec767-2f0c-42f5-af2d-49ea134908af" />
+
+- **Project Management**:
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 39 54 AM" src="https://github.com/user-attachments/assets/bdce39c3-55ab-4137-9c8a-9d06bf4287cd" />
+
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 40 01 AM" src="https://github.com/user-attachments/assets/9be26dfb-a9ea-41be-a42d-f3a6d9192ec2" />
+
+- **Messaging System**:
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 40 12 AM" src="https://github.com/user-attachments/assets/b864d88e-a299-4592-80e6-bdab1f6bb3e8" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 40 27 AM" src="https://github.com/user-attachments/assets/61e60aa0-a343-4229-9c45-e4005be54515" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 40 42 AM" src="https://github.com/user-attachments/assets/fee53088-840d-4398-823c-04a69f47b4ac" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 41 01 AM" src="https://github.com/user-attachments/assets/ca860db4-25e5-48cd-8af3-173a1bb3aba4" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-24 at 10 41 08 AM" src="https://github.com/user-attachments/assets/5b2fda69-ad58-41ee-bd43-bdd58ea67a9f" />
+
+
 
 ## 📈 (Future Scope)
 
