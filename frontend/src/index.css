@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Oxygen, Ubuntu, "Droid Sans", "Helvetica Neue", sans-serif;
+
+  /* Jira Brand Colors */
+  --color-jira-blue: #0052CC;
+  --color-jira-blue-hover: #0065FF;
+  --color-jira-blue-light: #DEEBFF;
+  --color-jira-blue-text: #0747A6;
+
+  /* Jira UI Colors */
+  --color-jira-bg: #FAFBFC;
+  --color-jira-surface: #FFFFFF;
+  --color-jira-text: #172B4D;
+  --color-jira-text-subtle: #5E6C84;
+  --color-jira-border: #DFE1E6;
+
+  /* Jira Semantic Colors */
+  --color-jira-danger: #DE350B;
+  --color-jira-success: #00875A;
+  --color-jira-success-bg: #E3FCEF;
+  --color-jira-warning: #FFAB00;
+
+  /* Shared Shadows */
+  --shadow-jira-card: 0 1px 1px rgba(9, 30, 66, 0.25), 0 0 1px rgba(9, 30, 66, 0.31);
+}
+
+body {
+  @apply bg-jira-bg text-jira-text font-sans;
+}
