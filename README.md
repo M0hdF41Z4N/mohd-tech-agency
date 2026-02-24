@@ -60,7 +60,9 @@ VITE_API_URL=http://localhost:5000/api
 To populate the database with sample data (Services, Users, Projects, Messages):
 ```bash
 cd ../backend
-npm run seed
+npm run seed # for generateing super admin
+or
+node src/seed-sample-data.js # for seeding sample data
 ```
 
 ### 5. Running the Application
@@ -119,6 +121,9 @@ npm run dev
 
 
 ## 📈 (Future Scope)
+
+- [ ] **Seach in message**: Better messages Search (including conversations and profile) like in whatsApp.
+- [ ] **Remove Deleting Anomalies**: Handling data deletion in better way.
 
 ### Backend & Infrastructure
 - [ ] **Automated Tests**: Expand the existing Jest suite to cover edge cases in messaging rules.
